@@ -15,4 +15,4 @@ Python · TensorFlow · Keras · NumPy · pandas
 
 ## Contact
 - LinkedIn: [https://www.linkedin.com/in/ibrahim-ahmed-330582283]
-- Email: [إhemazarad77@gmail.com]
+- Email: [hemazarad77@gmail.com]
