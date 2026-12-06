@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Ibrahim 👋
 
-<!--
-**Ibrahim9637/Ibrahim9637** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering graduate (Ahram Canadian University, 2026), focused on Machine Learning and AI.
 
-Here are some ideas to get you started:
+## What I'm working on
+- Studying Machine Learning and Deep Learning in depth
+- Building end-to-end AI projects across different domain
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- **[Pneumonia-Detection-CNN](https://github.com/Ibrahim9637/Pneumonia-Detection-CNN)**: CNN for detecting pneumonia from chest X-rays (TensorFlow/Keras)
+- **[custom-compiler](https://github.com/Ibrahim9637/custom-compiler)**: a compiler built from scratch in Python, covering the main compilation phases
+
+## Tech
+Python · TensorFlow · Keras · NumPy · pandas
+
+## Contact
+- LinkedIn: [https://www.linkedin.com/in/ibrahim-ahmed-330582283]
+- Email: [إhemazarad77@gmail.com]
